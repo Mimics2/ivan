@@ -1,0 +1,5 @@
+aiogram==3.10.0
+telethon==1.28.5
+aiohttp==3.9.1
+pydantic==2.5.0
+python-dotenv==1.0.0
